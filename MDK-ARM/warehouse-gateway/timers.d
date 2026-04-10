@@ -1,0 +1,15 @@
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/timers.c
+warehouse-gateway\timers.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+warehouse-gateway\timers.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+warehouse-gateway\timers.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+warehouse-gateway\timers.o: ../Core/Inc/FreeRTOSConfig.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+warehouse-gateway\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h

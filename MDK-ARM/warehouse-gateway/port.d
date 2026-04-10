@@ -1,0 +1,12 @@
+warehouse-gateway\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+warehouse-gateway\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+warehouse-gateway\port.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+warehouse-gateway\port.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+warehouse-gateway\port.o: ../Core/Inc/FreeRTOSConfig.h
+warehouse-gateway\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+warehouse-gateway\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+warehouse-gateway\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+warehouse-gateway\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+warehouse-gateway\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+warehouse-gateway\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+warehouse-gateway\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

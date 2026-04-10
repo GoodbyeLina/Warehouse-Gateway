@@ -1,0 +1,14 @@
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+warehouse-gateway\croutine.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+warehouse-gateway\croutine.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+warehouse-gateway\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+warehouse-gateway\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
